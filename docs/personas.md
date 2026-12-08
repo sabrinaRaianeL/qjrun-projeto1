@@ -34,3 +34,22 @@
 - Os avisos e divulgações enviadas no grupo do WhatsApp somem rápido quando os membros começam a conversar
 - Falta um meio oficial para encaminhar os interessados na hora de se inscrever em um evento
 - Retrabalho manual para confirmar informações básicas de eventos e planos com cada aluno
+
+---
+
+## Lucas Andrade
+
+**Idade:** 24 anos  
+**Cargo:** Aluno e Atleta Corredor do QJRun  
+**Perfil:** Começou a correr recentemente para melhorar o condicionamento físico e criar uma rotina saudável. Treina nos horários disponíveis fora do expediente de trabalho e gosta de participar das corridas de rua organizadas pelo clube, mas precisa de clareza sobre os treinos e pagamentos.
+
+**Objetivos:**
+- Consultar facilmente os dias, horários e locais dos treinos da sua turma (nível iniciante)
+- Acompanhar o status do seu plano de mensalidade e histórico de pagamentos sem precisar perguntar no WhatsApp
+- Visualizar as próximas corridas e eventos do clube e realizar sua inscrição de forma rápida
+- Receber lembretes e avisos importantes sobre treinos e vencimentos sem depender apenas do grupo de WhatsApp
+
+**Frustrações:**
+- Perder avisos sobre horários de treino ou abertura de inscrições em eventos no meio de muitas mensagens do grupo do WhatsApp
+- Não ter certeza se o comprovante de pagamento enviado no chat já foi conferido e atualizado
+- Dificuldade em saber quantas vagas ainda restam para participar de eventos especiais e corridas do clube
