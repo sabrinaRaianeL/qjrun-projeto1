@@ -70,8 +70,8 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ### HU005: Visualizar planos de mensalidade
 
-**Como** usuário autenticado (administrador ou aluno),
-**quero** visualizar a lista de planos de mensalidade ativos,
+**Como** usuário autenticado (administrador ou aluno),  
+**quero** visualizar a lista de planos de mensalidade ativos,  
 **para** consultar os valores, tipos e condições disponíveis no clube de corrida.
 
 **Critérios de aceitação:**
@@ -96,3 +96,16 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
+### HU007: Desativar plano de mensalidade
+
+**Como** administrador do clube de corrida,  
+**quero** desativar um plano de mensalidade que não será mais ofertado,  
+**para** removê-lo das opções disponíveis sem apagar seu registro histórico do banco de dados.
+
+**Critérios de aceitação:**
+- Apenas o usuário com perfil de administrador pode desativar planos
+- Ao confirmar a desativação, o sistema realiza uma exclusão lógica, alterando o status do plano para inativo sem excluí-lo fisicamente do banco
+- Caso o ID do plano informado não exista, o sistema retorna erro informando que o plano não foi encontrado
+- Planos desativados deixam de aparecer na listagem de planos ativos
+
+---
