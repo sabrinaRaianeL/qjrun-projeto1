@@ -136,3 +136,21 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 - Apenas o usuário com perfil de administrador pode acessar a listagem geral de alunos
 - Cada registro exibe as informações principais do aluno (nome, matrícula, CPF, e-mail, telefone, status, plano contratado e turma vinculada ou "Sem Turma")
 - Caso não existam alunos cadastrados, o sistema exibe a lista vazia com uma mensagem informativa
+
+---
+
+## Gestão de Turmas
+
+### HU010: Cadastrar turma
+
+**Como** administrador do clube de corrida,  
+**quero** cadastrar uma nova turma informando nome, nível (iniciante, médio ou avançado), horário de início e horário de término,  
+**para** organizar os grupos de treino.
+
+**Critérios de aceitação:**
+- O formulário exige os dados obrigatórios da turma: nome, nível da turma, horário de início e horário de término
+- Toda turma cadastrada é iniciada automaticamente com status ativo e contagem inicial de zero alunos vinculados
+- Após o cadastro, a turma passa a ser exibida na listagem de turmas ativas
+
+---
+
