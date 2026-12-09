@@ -19,3 +19,20 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 - Para os demais cadastros, a conta é criada como **Aluno**, exigindo também a data de nascimento e a seleção de um plano ativo, além de gerar uma matrícula única
 - A senha deve ter no mínimo 8 caracteres e ser armazenada de forma criptografada
 - A conta é iniciada com status ativo e, após o cadastro, o usuário é redirecionado para a tela de login
+
+---
+
+### HU002: Login
+
+**Como** usuário cadastrado,  
+**quero** fazer login utilizando meu e-mail e senha,  
+**para** acessar as funcionalidades do QJRun de acordo com o meu perfil.  
+
+**Critérios de aceitação:**  
+- O sistema valida se o e-mail existe e se a senha corresponde à senha criptografada no banco de dados
+- Usuários com conta desativada são impedidos de realizar login
+- Em caso de credenciais inválidas, o sistema exibe mensagem de erro informando se o erro é referente ao e-mail ou senha
+- Após login bem-sucedido, a API retorna um token JWT com os dados de autenticação e perfil do usuário
+- O usuário é redirecionado para a página inicial correspondente ao seu perfil de acesso
+
+---
