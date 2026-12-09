@@ -109,3 +109,15 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 - Planos desativados deixam de aparecer na listagem de planos ativos
 
 ---
+
+### HU008: Listar alunos vinculados a um plano
+
+**Como** administrador do clube de corrida,  
+**quero** consultar a lista de alunos associados a um plano específico,  
+**para** acompanhar e identificar os assinantes vinculados.
+
+**Critérios de aceitação:**
+- Apenas o usuário com perfil de administrador pode consultar os alunos vinculados a um plano
+- Caso o ID do plano informado não exista, o sistema retorna erro informando que o plano não foi encontrado
+- A listagem exibe os dados dos alunos vinculados ao plano (nome, matrícula, CPF, e-mail, telefone, data de nascimento, status e turma atual ou "Sem Turma")
+- Caso não existam alunos associados ao plano, o sistema retorna uma lista vazia com uma mensagem informativa
