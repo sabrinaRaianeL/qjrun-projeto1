@@ -121,3 +121,18 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 - Caso o ID do plano informado não exista, o sistema retorna erro informando que o plano não foi encontrado
 - A listagem exibe os dados dos alunos vinculados ao plano (nome, matrícula, CPF, e-mail, telefone, data de nascimento, status e turma atual ou "Sem Turma")
 - Caso não existam alunos associados ao plano, o sistema retorna uma lista vazia com uma mensagem informativa
+
+---
+
+## Gestão de Alunos
+
+### HU009: Listar alunos cadastrados
+
+**Como** administrador do clube de corrida,  
+**quero** visualizar a lista de alunos cadastrados no sistema,  
+**para** acompanhar os atletas ativos, seus planos e suas respectivas turmas.
+
+**Critérios de aceitação:**
+- Apenas o usuário com perfil de administrador pode acessar a listagem geral de alunos
+- Cada registro exibe as informações principais do aluno (nome, matrícula, CPF, e-mail, telefone, status, plano contratado e turma vinculada ou "Sem Turma")
+- Caso não existam alunos cadastrados, o sistema exibe a lista vazia com uma mensagem informativa
