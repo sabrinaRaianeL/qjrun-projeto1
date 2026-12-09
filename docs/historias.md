@@ -65,3 +65,20 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 - O valor do plano deve ser maior que zero
 - Todo plano cadastrado é iniciado com status ativo
 - Após o cadastro, o plano passa a aparecer na listagem de planos ativos
+
+---
+
+### HU005: Visualizar planos
+
+**Como** usuário autenticado (administrador ou aluno),
+**quero** visualizar a lista de planos de mensalidade ativos,
+**para** consultar os valores, tipos e condições disponíveis no clube de corrida.
+
+**Critérios de aceitação:**
+- O sistema exibe apenas os planos que estão com status ativo
+- A listagem pode ser consultada por qualquer usuário autenticado
+- Cada item apresenta as informações principais do plano (nome/tipo, descrição, valor e duração)
+- Caso não existam planos ativos cadastrados, o sistema exibe uma mensagem informativa
+
+---
+
