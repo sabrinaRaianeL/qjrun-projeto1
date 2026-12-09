@@ -68,7 +68,7 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
-### HU005: Visualizar planos
+### HU005: Visualizar planos de mensalidade
 
 **Como** usuário autenticado (administrador ou aluno),
 **quero** visualizar a lista de planos de mensalidade ativos,
