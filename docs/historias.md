@@ -36,3 +36,18 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 - O usuário é redirecionado para a página inicial correspondente ao seu perfil de acesso
 
 ---
+
+### HU003: Logout
+
+**Como** usuário autenticado,  
+**quero** encerrar minha sessão na plataforma,  
+**para** sair da minha conta com segurança.
+
+**Critérios de aceitação:**
+- O botão de sair (logout) está acessível no menu de navegação em qualquer página autenticada
+- Ao clicar no botão "Sair" o token JWT e os dados da sessão do usuário são removidos do armazenamento local do navegador
+- Após o logout, o usuário é redirecionado para a tela de login
+- Tentativas de acessar rotas protegidas após o logout exigem nova autenticação
+
+---
+
