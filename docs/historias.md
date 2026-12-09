@@ -51,3 +51,17 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
+## Gestão de Planos
+
+### HU004: Cadastrar plano de mensalidade
+
+**Como** administrador do clube de corrida,  
+**quero** cadastrar planos de mensalidade,  
+**para** disponibilizar opções de assinatura aos alunos do QJRun.
+
+**Critérios de aceitação:**
+- Apenas o usuário com perfil de administrador pode cadastrar planos
+- O formulário exige nome do plano, descrição, valor mensal e duração (em meses)
+- O valor do plano deve ser maior que zero
+- Todo plano cadastrado é iniciado com status ativo
+- Após o cadastro, o plano passa a aparecer na listagem de planos ativos
