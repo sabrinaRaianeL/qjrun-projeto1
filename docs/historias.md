@@ -167,3 +167,16 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
+### HU012: Editar turma
+
+**Como** administrador do clube de corrida,  
+**quero** editar os dados de uma turma existente,  
+**para** atualizar seu nome, nível ou horários de início e término conforme a necessidade dos treinos.
+
+**Critérios de aceitação:**
+- O administrador pode alterar o nome, o nível da turma, o horário de início e o horário de término, preservando o identificador e o status ativo do registro
+- Caso o ID da turma informado não exista, o sistema retorna erro informando que a turma não foi encontrada
+- Após salvar, os dados atualizados e a contagem atual de alunos vinculados são refletidos imediatamente na listagem de turmas ativas
+
+---
+
