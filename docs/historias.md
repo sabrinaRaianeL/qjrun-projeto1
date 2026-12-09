@@ -180,3 +180,14 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
+### HU013: Desativar turma
+
+**Como** administrador do clube de corrida,  
+**quero** desativar uma turma que não está mais em funcionamento,  
+**para** removê-la da listagem ativa sem apagar seu registro histórico do banco de dados.
+
+**Critérios de aceitação:**
+- O sistema impede a desativação caso a turma ainda possua alunos ativos vinculados, retornando erro e orientando a remoção ou realocação dos alunos antes
+- Caso não haja alunos vinculados, o sistema realiza uma exclusão lógica, alterando o status da turma para inativo sem excluí-la fisicamente do banco
+- Caso o ID da turma informado não exista, o sistema retorna erro informando que a turma não foi encontrada
+- Turmas desativadas deixam de ser exibidas na listagem de turmas
