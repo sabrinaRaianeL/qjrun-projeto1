@@ -68,7 +68,7 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
-### HU005: Visualizar planos de mensalidade
+### HU005: Listar planos de mensalidade
 
 **Como** usuário autenticado (administrador ou aluno),  
 **quero** visualizar a lista de planos de mensalidade ativos,  
@@ -151,6 +151,19 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 - O formulário exige os dados obrigatórios da turma: nome, nível da turma, horário de início e horário de término
 - Toda turma cadastrada é iniciada automaticamente com status ativo e contagem inicial de zero alunos vinculados
 - Após o cadastro, a turma passa a ser exibida na listagem de turmas ativas
+
+---
+
+### HU011: Listar turmas
+
+**Como** usuário autenticado (administrador ou aluno),  
+**quero** visualizar a lista de turmas ativas do clube de corrida,  
+**para** consultar os nomes, níveis, horários e a quantidade de alunos vinculados.
+
+**Critérios de aceitação:**
+- O sistema retorna apenas as turmas que estão com status ativo
+- Cada item da listagem exibe nome, nível da turma (iniciante, médio ou avançado), horário de início, horário de término e a quantidade de alunos ativos vinculados
+- Caso não existam turmas ativas cadastradas, o sistema exibe uma lista vazia e uma mensagem informativa
 
 ---
 
