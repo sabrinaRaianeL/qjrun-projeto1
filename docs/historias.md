@@ -82,3 +82,17 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
+### HU006: Editar plano de mensalidade
+
+**Como** administrador do clube de corrida,  
+**quero** editar os dados de um plano existente,  
+**para** atualizar nome, preço, duração ou descrição sem comprometer o histórico dos registros anteriores.
+
+**Critérios de aceitação:**
+- Apenas o usuário com perfil de administrador pode editar planos
+- Ao salvar a edição, o sistema desativa a versão anterior do plano e cria um novo registro ativo com os dados atualizados
+- Caso o ID do plano informado não exista, o sistema retorna erro informando que o plano não foi encontrado
+- Após a atualização, apenas a nova versão do plano aparece na listagem de planos ativos
+
+---
+
