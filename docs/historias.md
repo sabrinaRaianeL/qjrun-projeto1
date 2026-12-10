@@ -262,3 +262,16 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
+### HU019: Editar evento
+
+**Como** administrador do clube de corrida,  
+**quero** editar os dados de um evento existente,  
+**para** atualizar nome, descrição, local, data, horário, número de vagas ou valor de inscrição conforme necessário.
+
+**Critérios de aceitação:**
+- Apenas o usuário com perfil de administrador pode cadastrar eventos
+- Caso o ID do evento informado não exista, o sistema retorna erro informando que o evento não foi encontrado
+- Após salvar, os dados atualizados são refletidos imediatamente na listagem de eventos ativos
+
+---
+
