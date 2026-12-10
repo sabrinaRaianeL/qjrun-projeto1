@@ -286,3 +286,20 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 - O sistema valida a disponibilidade de vagas antes de confirmar, bloqueando a inscrição caso o número de inscritos já tenha atingido o limite de vagas do evento
 - O sistema impede que o mesmo aluno realize inscrição duplicada em um evento no qual já está inscrito
 - Ao confirmar a inscrição, o aluno é adicionado à lista de inscritos do evento e o saldo de vagas disponíveis é atualizado
+
+---
+
+### HU021: Cancelar inscrição em um evento
+
+**Como** aluno autenticado,  
+**quero** cancelar minha inscrição em um evento no qual estou inscrito,  
+**para** liberar minha vaga caso eu não possa mais participar.
+
+**Critérios de aceitação:**
+- Apenas alunos autenticados podem cancelar sua própria inscrição em eventos
+- Caso o aluno não esteja inscrito no evento informado, o sistema bloqueia a operação e retorna erro informando que a inscrição não foi encontrada
+- Caso o ID do evento informado não exista, o sistema retorna erro informando que o evento não foi encontrado
+- Ao confirmar o cancelamento, o aluno é removido da lista de inscritos do evento e uma vaga volta a ficar disponível
+
+---
+
