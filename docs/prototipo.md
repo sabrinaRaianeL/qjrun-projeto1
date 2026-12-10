@@ -4,6 +4,7 @@ Protótipo de baixa fidelidade das telas principais. Ele traduz as histórias de
 
 - **Protótipo navegável:** [`prototipo/index.html`](prototipo/index.html) — baixe o arquivo e abra no navegador, ou ative o GitHub Pages (`Settings → Pages → Deploy from a branch → master / docs`).
 - **Wireframes abaixo:** visíveis diretamente no GitHub, sem precisar abrir o HTML.
+- **Validação:** [`validacao-prototipo.md`](validacao-prototipo.md) — testes de usabilidade, resultados e ajustes aplicados.
 
 ## Princípios de design
 
@@ -145,11 +146,11 @@ flowchart TD
 | Próximas corridas e eventos                  [+ Novo evento]  |
 +--------------------------------------------------------------+
 | Corrida 5km — Praça Central                                  |
-| 12/12/2026 08:00 · R$ 30 · 12 de 50 vagas                    |
+| 12/12/2026 08:00 · R$ 30 · 12 vagas restantes de 50          |
 | [ Inscrever-se ]   ← aluno · cria inscrição PENDENTE (HU017) |
 +--------------------------------------------------------------+
 | Treino especial — Parque do Povo                             |
-| 18/12/2026 06:30 · Gratuito · 20 de 30 vagas                 |
+| 18/12/2026 06:30 · Gratuito · 20 vagas restantes de 30       |
 | [ Inscrever-se ]                                             |
 +--------------------------------------------------------------+
 ```

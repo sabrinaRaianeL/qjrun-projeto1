@@ -44,12 +44,14 @@ flowchart LR
 
 Os cortes são horizontais: cada release entrega um pedaço vertical de valor para o usuário, não uma camada técnica.
 
-| Release | Nome | Histórias | Valor entregue | Por que vai primeiro |
-|---|---|---|---|---|
-| **R1** | MVP — Acesso e planos | HU001 a HU007 | Conta com perfil, login/logout e catálogo de planos de mensalidade | É a base: sem autenticação e sem planos não há cadastro de alunos nem cobrança |
-| **R2** | Operação — Alunos e turmas | HU008, HU009, HU010 a HU014, HU021 | Gestão completa de alunos e turmas por nível, com vínculo e desativação | Resolve o gargalo operacional confirmado nas entrevistas |
-| **R3** | Eventos e pagamentos | HU015 a HU019 | Inscrição em corridas com controle de vagas e registro/consulta de pagamentos | Fecha o fluxo de receita e substitui planilhas e comprovantes no WhatsApp |
-| **R4** | Comunicação | HU020 | Notificações automáticas sobre treinos, vencimentos e inscrições | Automatiza a comunicação que hoje se perde no grupo |
+| Release | Sprint | Nome | Histórias | Valor entregue | MoSCoW predominante |
+|---|---|---|---|---|---|
+| **R1** | Sprint 1 | MVP — Acesso e planos | HU001 a HU007 | Conta com perfil, login/logout e catálogo de planos de mensalidade | Must |
+| **R2** | Sprint 2 | Operação — Alunos e turmas | HU008, HU009, HU010 a HU014, HU021 | Gestão completa de alunos e turmas por nível, com vínculo e desativação | Must (HU021 é Could) |
+| **R3** | Sprint 3 | Eventos e pagamentos | HU015 a HU019 | Inscrição em corridas com controle de vagas e registro/consulta de pagamentos | Should (HU017 é Must) |
+| **R4** | Sprint 4 | Comunicação | HU020 | Notificações automáticas sobre treinos, vencimentos e inscrições | Could |
+
+A ordem segue o valor de negócio: R1 é a base (sem autenticação e planos não há cadastro nem cobrança); R2 ataca o gargalo operacional confirmado nas entrevistas; R3 fecha o fluxo de receita e substitui planilhas e comprovantes; R4 automatiza a comunicação que hoje se perde no grupo.
 
 ## Dependências entre histórias
 

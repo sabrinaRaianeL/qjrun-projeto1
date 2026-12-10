@@ -22,9 +22,11 @@ Uma história de usuário **só entra no Sprint/Backlog de execução** quando t
 
 - [ ] Título no padrão `HUxxx - Nome da história`.
 - [ ] Corpo da issue com a história e os critérios de aceitação.
-- [ ] Labels de **épico**, **tipo** e **release** aplicadas.
-- [ ] **Milestone** da release (R1, R2, R3 ou R4) definida.
+- [ ] Labels de **épico**, **tipo**, **release**, **MoSCoW**, **Size** e **Sprint** aplicadas.
+- [ ] **Milestone** da release (R1, R2, R3 ou R4) definida e **Sprint** correspondente informada.
 - [ ] Prioridade definida (ordem no backlog ou campo de prioridade).
+- [ ] Classificação **MoSCoW** justificada: Must é bloqueante da release; Should é importante; Could é desejável.
+- [ ] **Size** coerente com a estimativa em pontos (XP=1, P=2, M=3, G=5, GG=8).
 - [ ] Responsável (assignee) definido quando aplicável.
 
 > Regra prática: **se não dá para explicar como testar, ainda não está pronto.**

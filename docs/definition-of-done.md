@@ -30,7 +30,7 @@ Uma história, tarefa ou artefato **só é considerado concluído** quando todos
 
 - [ ] Todas as issues com título, corpo, labels, milestone e responsável preenchidos.
 - [ ] Colunas/status do board configurados: `Backlog`, `Ready`, `In Progress`, `Review`, `Done`.
-- [ ] Campos de **Prioridade** e **Estimativa** preenchidos em todas as histórias.
+- [ ] Campos de **Épico**, **MoSCoW**, **Size**, **Sprint**, **Prioridade** e **Estimativa** preenchidos em todas as histórias.
 - [ ] Definition of Ready e Definition of Done **linkadas** na descrição do projeto.
 - [ ] Board e repositório **públicos** e com acesso verificado em navegador anônimo.
 

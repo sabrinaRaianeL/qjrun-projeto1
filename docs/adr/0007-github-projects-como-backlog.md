@@ -10,7 +10,7 @@ A entrega exige backlog no GitHub Projects, com Definition of Ready e Definition
 
 ## Decisão
 
-Usar o **GitHub Projects** como única fonte de verdade do backlog. Cada HU vira uma issue com título `HUxxx - Nome`, corpo com a história e critérios de aceitação, labels de épico/tipo/release e milestone da release. O board terá as colunas `Backlog`, `Ready`, `In Progress`, `Review` e `Done`, e as definitions serão linkadas na descrição do projeto.
+Usar o **GitHub Projects** como única fonte de verdade do backlog. Cada HU vira uma issue com título `HUxxx - Nome`, corpo com a história e critérios de aceitação, labels de épico/tipo/release/prioridade/MoSCoW/Size/Sprint e milestone da release. O board terá as colunas `Backlog`, `Ready`, `In Progress`, `Review` e `Done`, campos personalizados **Épico, MoSCoW, Size e Sprint**, e as definitions serão linkadas na descrição do projeto. A correspondência é: release = milestone, sprint = iteração, prioridade = urgência e MoSCoW = valor dentro da release.
 
 ## Consequências
 

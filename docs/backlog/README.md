@@ -4,7 +4,7 @@ Este diretório contém o backlog do projeto pronto para ser importado para o Gi
 
 | Arquivo | Para que serve |
 |---|---|
-| [`issues.json`](issues.json) | Fonte de verdade das 21 histórias, 4 milestones, 15 labels e estimativas |
+| [`issues.json`](issues.json) | Fonte de verdade das 21 histórias, 4 milestones, 26 labels e campos do board (MoSCoW, Size, Sprint) |
 | [`criar_issues.py`](criar_issues.py) | Script que cria labels, milestones e issues pela API REST do GitHub |
 | [`README.md`](README.md) | Este passo a passo |
 
@@ -12,15 +12,15 @@ Este diretório contém o backlog do projeto pronto para ser importado para o Gi
 
 ## Visão geral do backlog
 
-| Release | Milestone | Histórias | Pontos |
-|---|---|---|---|
-| R1 — MVP: Acesso e planos | R1 | HU001–HU007 | 19 |
-| R2 — Operação: Alunos e turmas | R2 | HU008–HU014, HU021 | 18 |
-| R3 — Eventos e pagamentos | R3 | HU015–HU019 | 15 |
-| R4 — Comunicação | R4 | HU020 | 3 |
-| **Total** | | **21 histórias** | **55 pontos** |
+| Release | Milestone | Sprint | Histórias | Pontos | MoSCoW |
+|---|---|---|---|---|---|
+| R1 — MVP: Acesso e planos | R1 | Sprint 1 | HU001–HU007 | 19 | Must |
+| R2 — Operação: Alunos e turmas | R2 | Sprint 2 | HU008–HU014, HU021 | 18 | Must / Could |
+| R3 — Eventos e pagamentos | R3 | Sprint 3 | HU015–HU019 | 15 | Must / Should |
+| R4 — Comunicação | R4 | Sprint 4 | HU020 | 3 | Could |
+| **Total** | | **4 sprints** | **21 histórias** | **55 pontos** | |
 
-A rastreabilidade é: **Épico (label) → História (issue) → Release (milestone) → Entrega (board)**.
+A rastreabilidade é: **Épico (label) → História (issue) → Release (milestone) → Sprint (iteration) → Entrega (board)**.
 
 ---
 
@@ -53,7 +53,7 @@ python docs/backlog/criar_issues.py
 
 O `--dry-run` apenas lista o que será criado; não envia nada. A execução real:
 
-- cria as **15 labels** (épico, tipo, release e prioridade);
+- cria as **26 labels** (épico, tipo, release, prioridade, MoSCoW, Size e Sprint);
 - cria as **4 milestones** (R1 a R4);
 - cria as **21 issues** com história, critérios de aceitação, estimativa e dependências.
 
@@ -70,10 +70,19 @@ Remove-Item Env:GITHUB_TOKEN
 1. No repositório, aba **Projects** → **New project** → modelo **Board** → nome `QJRun — Backlog`.
 2. Visibilidade: **Public** (a entrega pede link do GitHub Projects da equipe).
 3. Configure as colunas (status): `Backlog`, `Ready`, `In Progress`, `Review`, `Done`.
-4. Adicione campos personalizados:
-   - **Prioridade** (Alta, Média, Baixa);
-   - **Estimativa** (número, em pontos de história);
-   - **Épico** (texto ou seleção única).
+4. Adicione os campos personalizados abaixo (os valores de cada história já estão em `issues.json`):
+
+   | Campo | Tipo | Valores |
+   |---|---|---|
+   | **Épico** | Single select | Autenticação, Planos, Alunos, Turmas, Eventos, Pagamentos, Comunicação |
+   | **MoSCoW** | Single select | Must, Should, Could |
+   | **Size** | Single select | XP (1 pt), P (2), M (3), G (5), GG (8) |
+   | **Sprint** | Iteration | Sprint 1, Sprint 2, Sprint 3, Sprint 4 |
+   | **Prioridade** | Single select | Alta, Média, Baixa |
+   | **Estimativa** | Number | pontos de história (1, 2, 3, 5, 8) |
+
+   equivalência de Size: 1 ponto = XP · 2 = P · 3 = M · 5 = G · 8 = GG.
+   As labels `moscow: ...`, `size: ...` e `sprint: ...` já vêm preenchidas nas issues, então o board pode ser conferido mesmo antes de configurar os campos.
 5. Em **Settings → About/Description**, cole os links das definitions:
    - https://github.com/sabrinaRaianeL/qjrun-projeto1/blob/master/docs/definition-of-ready.md
    - https://github.com/sabrinaRaianeL/qjrun-projeto1/blob/master/docs/definition-of-done.md
@@ -95,7 +104,7 @@ Marque na descrição do board a regra: **WIP limit de 2** em `In Progress` e `R
 
 - [ ] Link do repositório público abre em navegador anônimo.
 - [ ] Link do GitHub Projects abre em navegador anônimo e mostra as 21 issues.
-- [ ] Cada issue tem título `HUxxx - ...`, critérios de aceitação, labels, milestone e prioridade.
+- [ ] Cada issue tem título `HUxxx - ...`, critérios de aceitação, labels, milestone, prioridade, MoSCoW, Size e Sprint.
 - [ ] As 4 milestones aparecem com as histórias corretas.
 - [ ] DoR e DoD estão linkadas no board e referenciadas no README.
 - [ ] `docs/equipe.md` está com nomes completos, matrículas e turmas preenchidos.
@@ -107,9 +116,9 @@ Marque na descrição do board a regra: **WIP limit de 2** em `In Progress` e `R
 
 **Título:** `HUxxx - Nome curto da história`
 
-**Labels obrigatórias:** `tipo: história de usuário`, `épico: <nome>`, `release: R<n>`, `prioridade: <alta|média|baixa>`
+**Labels obrigatórias:** `tipo: história de usuário`, `épico: <nome>`, `release: R<n>`, `prioridade: <alta|média|baixa>`, `moscow: <must|should|could>`, `size: <XP|P|M|G|GG>`, `sprint: <1|2|3|4>`
 
-**Milestone:** a release do [story map](../story-map.md).
+**Milestone:** a release do [story map](../story-map.md). **Sprint:** a iteração correspondente à release.
 
 **Corpo:** história no formato *Como / quero / para*, metadados (épico, release, estimativa, prioridade), critérios de aceitação e dependências.
 

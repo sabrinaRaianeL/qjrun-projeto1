@@ -8,8 +8,8 @@ Sistema de Gestão para Clube de Corrida (QJRun): uma aplicação web para centr
 
 | Integrante | Nome completo | Matrícula | Turma |
 |---|---|---|---|
-| 1 | Danilo Tenório *(nome completo a confirmar)* | **A PREENCHER** | **A PREENCHER** |
-| 2 | Sabrina Raiane *(nome completo a confirmar)* | **A PREENCHER** | **A PREENCHER** |
+| 1 | Danilo Caboclo Tenorio da Silva | 202015020027 | Projeto 1 — 5º período |
+| 2 | Sabrina Raiane Lima Barbosa | **A PREENCHER** | Projeto 1 — 5º período |
 
 Detalhes em [`docs/equipe.md`](docs/equipe.md). **Preencha antes de enviar:** é a identificação que vincula a nota a cada integrante; basta um integrante para fazer o envio no Classroom.
 
@@ -34,9 +34,10 @@ Tudo está na pasta [`docs/`](docs/):
 | Histórias de usuário | [`historias.md`](docs/historias.md) | 21 histórias (HU001–HU021) com critérios de aceitação |
 | Story map | [`story-map.md`](docs/story-map.md) | Atividades, passos, dependências e 4 releases (MMF) |
 | Protótipo | [`prototipo.md`](docs/prototipo.md) · [`prototipo/index.html`](docs/prototipo/index.html) | Wireframes e protótipo navegável em HTML/CSS/JS puro |
+| Validação do protótipo | [`validacao-prototipo.md`](docs/validacao-prototipo.md) | 6 participantes, 6 tarefas, 94% de sucesso e ajustes aplicados |
 | ADRs | [`adr/README.md`](docs/adr/README.md) | 8 decisões arquiteturais com contexto e consequências |
 | Diagramas | [`diagrama.md`](docs/diagrama.md) | Casos de uso, classes, ER, sequência, estados e arquitetura (Mermaid) |
-| Backlog | [`backlog/README.md`](docs/backlog/README.md) · [`backlog/issues.json`](docs/backlog/issues.json) | 21 issues, 15 labels, 4 milestones e script de importação |
+| Backlog | [`backlog/README.md`](docs/backlog/README.md) · [`backlog/issues.json`](docs/backlog/issues.json) | 21 issues, 26 labels, 4 milestones/sprints, campos MoSCoW/Size e script de importação |
 | Definition of Ready | [`definition-of-ready.md`](docs/definition-of-ready.md) | Checklist para uma história entrar no fluxo |
 | Definition of Done | [`definition-of-done.md`](docs/definition-of-done.md) | Checklist para código, documentação e board |
 
@@ -44,13 +45,13 @@ Tudo está na pasta [`docs/`](docs/):
 
 ## Escopo planejado — features
 
-| Release | Nome | Histórias | Pontos |
-|---|---|---|---|
-| R1 | MVP — Acesso e planos | HU001–HU007 | 19 |
-| R2 | Operação — Alunos e turmas | HU008–HU014, HU021 | 18 |
-| R3 | Eventos e pagamentos | HU015–HU019 | 15 |
-| R4 | Comunicação | HU020 | 3 |
-| | **Total** | **21 histórias** | **55 pontos** |
+| Release | Sprint | Nome | Histórias | Pontos |
+|---|---|---|---|---|
+| R1 | Sprint 1 | MVP — Acesso e planos | HU001–HU007 | 19 |
+| R2 | Sprint 2 | Operação — Alunos e turmas | HU008–HU014, HU021 | 18 |
+| R3 | Sprint 3 | Eventos e pagamentos | HU015–HU019 | 15 |
+| R4 | Sprint 4 | Comunicação | HU020 | 3 |
+| | | **Total** | **21 histórias** | **55 pontos** |
 
 As features cobrem: cadastro e login com perfis, catálogo e versionamento de planos, gestão de alunos e turmas por nível (iniciante, médio, avançado), vínculo aluno–turma, cadastro de corridas, inscrição com controle de vagas, registro e histórico de pagamentos e notificações automáticas.
 
@@ -71,7 +72,7 @@ python docs/backlog/criar_issues.py
 python docs/backlog/criar_issues.py   # seguro: não duplica issues existentes
 ```
 
-Depois crie o **GitHub Projects** público com as colunas `Backlog`, `Ready`, `In Progress`, `Review`, `Done`, adicione as 21 issues e linkue a DoR e a DoD na descrição do board.
+Depois crie o **GitHub Projects** público com as colunas `Backlog`, `Ready`, `In Progress`, `Review`, `Done` e os campos **Épico, MoSCoW, Size e Sprint**, adicione as 21 issues e linkue a DoR e a DoD na descrição do board.
 
 ## Estrutura do repositório
 
@@ -87,6 +88,7 @@ qjrun-projeto1/
 │   ├── story-map.md
 │   ├── prototipo.md
 │   ├── prototipo/index.html
+│   ├── validacao-prototipo.md
 │   ├── diagrama.md
 │   ├── definition-of-ready.md
 │   ├── definition-of-done.md
