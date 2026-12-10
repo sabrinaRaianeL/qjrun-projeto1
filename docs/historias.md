@@ -317,3 +317,19 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
+## Gestão de Pagamentos
+
+### HU023: Gerar cobrança automática de mensalidade ou inscrição
+
+**Como** sistema do clube de corrida (integrado ao gateway de pagamento),  
+**quero** gerar automaticamente uma cobrança vinculada ao aluno ativo para mensalidade de plano ou taxa de inscrição em evento,  
+**para** disponibilizar a fatura com código Pix Copia e Cola e controlar os vencimentos financeiros.
+
+**Critérios de aceitação:**
+- O sistema gera a cobrança automaticamente quando há ciclo de mensalidade de plano ou solicitação de inscrição em evento pago para um aluno
+- Toda cobrança é criada com status inicial pendente, valor, referência, data de vencimento e código pix gerado via gateway de pagamento
+- Quando o tipo de pagamento for mensalidade, o sistema vincula a cobrança ao plano ativo do aluno
+- Quando o tipo de pagamento for taxa de evento, o sistema vincula a cobrança à inscrição correspondente
+
+---
+
