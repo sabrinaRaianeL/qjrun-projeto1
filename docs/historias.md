@@ -191,3 +191,19 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 - Caso não haja alunos vinculados, o sistema realiza uma exclusão lógica, alterando o status da turma para inativo sem excluí-la fisicamente do banco
 - Caso o ID da turma informado não exista, o sistema retorna erro informando que a turma não foi encontrada
 - Turmas desativadas deixam de ser exibidas na listagem de turmas
+
+---
+
+### HU014: Visualizar alunos vinculados a uma turma
+
+**Como** administrador do clube de corrida,  
+**quero** visualizar a lista de alunos vinculados a uma turma específica,  
+**para** acompanhar os atletas que participam daquele horário e nível de treino.
+
+**Critérios de aceitação:**
+- Em cada turma cadastrada no sistema há um botão "Visualizar alunos vinculados" que exibe a lista de todos os alunos da turma
+- Caso o ID da turma informada não exista, o sistema retorna erro informando que a turma não foi encontrada
+- Caso a turma ainda não possua alunos vinculados, o sistema retorna uma lista vazia com uma mensagem informativa
+
+---
+
