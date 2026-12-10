@@ -249,3 +249,16 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
+### HU018: Listar eventos ativos
+
+**Como** usuário autenticado (administrador ou aluno),  
+**quero** visualizar a lista de eventos ativos do clube de corrida,  
+**para** consultar informações de eventos.
+
+**Critérios de aceitação:**
+- O sistema retorna apenas os eventos que estão com status ativo
+- Cada evento da lista exibe nome, descrição, local, data, horário, quantidade de vagas , valor de inscrição e quantidade de alunos já inscritos
+- Caso não existam eventos ativos cadastrados, o sistema exibe uma lista vazia com uma mensagem informativa
+
+---
+
