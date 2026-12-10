@@ -319,72 +319,43 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ## Gestão de Pagamentos
 
-### HU023: Gerar cobrança automática de mensalidade ou inscrição
-
-**Como** sistema do clube de corrida (integrado ao gateway de pagamento),  
-**quero** gerar automaticamente uma cobrança vinculada ao aluno ativo para mensalidade de plano ou taxa de inscrição em evento,  
-**para** disponibilizar a fatura com código Pix Copia e Cola e controlar os vencimentos financeiros.
-
-**Critérios de aceitação:**
-- O sistema gera a cobrança automaticamente quando há ciclo de mensalidade de plano ou solicitação de inscrição em evento pago para um aluno
-- Toda cobrança é criada com status inicial pendente, valor, referência, data de vencimento e código pix gerado via gateway de pagamento
-- Quando o tipo de pagamento for mensalidade, o sistema vincula a cobrança ao plano ativo do aluno
-- Quando o tipo de pagamento for taxa de evento, o sistema vincula a cobrança à inscrição correspondente
-
----
-
-### HU024: Listar pagamentos
+### HU023: Listar pagamentos
 
 **Como** administrador do clube de corrida,  
-**quero** visualizar a lista dos pagamentos registrados no sistema,  
-**para** acompanhar a situação financeira, priorizando cobranças em atraso e pendentes.
+**quero** visualizar a lista dos pagamentos registrados no sistema com os atrasos atualizados automaticamente,  
+**para** acompanhar a situação financeira priorizando cobranças vencidas e pendentes.
 
 **Critérios de aceitação:**
-- Apenas administradores autenticados podem acessar a lista de pagamentos do clube
+- Apenas administradores autenticados podem acessar a lista geral de pagamentos do clube
 - A consulta retorna os resultados de forma paginada, ordenando prioritariamente os pagamentos com status atrasado e pendente
+- O sistema verifica periodicamente as cobranças pendentes e altera automaticamente para status atrasado aquelas cuja data de vencimento já passou
 - Cada pagamento exibe o aluno vinculado, tipo de pagamento (plano ou inscrição), referência, valor, data de vencimento, data de pagamento (quando houver) e status atual
 - Caso não existam pagamentos registrados, o sistema retorna uma página vazia com uma mensagem informativa
 
 ---
 
-### HU025: Consultar faturas e código pix
+### HU024: Consultar faturas e código Pix
 
 **Como** aluno autenticado,  
-**quero** visualizar o histórico das minhas faturas e acessar o código Pix Copia e Cola das cobranças em aberto,  
+**quero** visualizar o histórico das minhas faturas e acessar o código Pix Copia e Cola das cobranças geradas para mim,  
 **para** acompanhar minhas mensalidades e taxas de inscrição em eventos e realizar os pagamentos pendentes.
 
 **Critérios de aceitação:**
-- O aluno autenticado pode consultar exclusivamente as suas próprias faturas
-- O sistema bloqueia o acesso caso um aluno tente consultar faturas vinculadas a outro ID de usuário
-- Cada fatura exibe referência, tipo de pagamento, valor, data de vencimento, data de pagamento (quando paga), status e o código pix
+- O aluno autenticado pode consultar exclusivamente as suas próprias faturas, sendo bloqueado caso tente acessar cobranças vinculadas a outro ID de usuário
+- As cobranças são geradas automaticamente pelo sistema (no ciclo mensal do plano contratado ou ao solicitar inscrição em evento pago) com status inicial pendente, valor, referência, data de vencimento e código Pix gerado via gateway de pagamento
+- Cada fatura exibe referência, tipo de pagamento (plano ou inscrição), valor, data de vencimento, data de pagamento (quando paga), status atual e o código Pix Copia e Cola
 - Caso o aluno ainda não possua faturas registradas, o sistema retorna uma lista vazia com uma mensagem informativa
 
 ---
 
-### HU026: Confirmar pagamento e aprovar inscrição vinculada
+### HU025: Confirmar pagamento
 
-**Como** sistema do clube de corrida (via retorno do gateway de pagamento ou baixa administrativa),  
-**quero** registrar a confirmação de uma cobrança paga e aprovar automaticamente a inscrição em evento quando aplicável,  
-**para** manter o status financeiro atualizado e liberar a participação do aluno sem intervenção manual extra.
+**Como** administrador do clube de corrida,  
+**quero** registrar manualmente a baixa de um pagamento recebido ou acompanhar a confirmação automática vinda do gateway,  
+**para** manter o controle financeiro atualizado e liberar automaticamente a inscrição do aluno em eventos pagos.
 
 **Critérios de aceitação:**
-- Ao receber a confirmação de pagamento (via webhook do gateway de pagamento ou ação de baixa por administrador autenticado ), o sistema atualiza o status da cobrança para pago e registra a data de pagamento com a data atual
-- Quando o pagamento confirmado for do tipo taxa de evento e possuir uma inscrição vinculada, o sistema aprova automaticamente a inscrição correspondente
+- Apenas administradores autenticados podem realizar a baixa manual de pagamentos no sistema
+- Ao confirmar um pagamento (seja por baixa administrativa ou por retorno automático via webhook do gateway de pagamento), o sistema altera o status da cobrança para pago e registra a data de pagamento com a data atual
+- Quando o pagamento confirmado for referente à taxa de inscrição em um evento, o sistema aprova automaticamente a inscrição vinculada do aluno
 - Caso o ID do pagamento informado não exista, o sistema retorna erro informando que o pagamento não foi encontrado
-
----
-
-### HU027: Atualizar automaticamente pagamentos vencidos para atrasados
-
-**Como** sistema do clube de corrida,  
-**quero** verificar periodicamente as cobranças com status pendente cuja data de vencimento já passou e alterá-las para atrasadas,  
-**para** manter o controle de inadimplência sempre atualizado sem depender de verificação manual.
-
-**Critérios de aceitação:**
-- O sistema executa automaticamente uma rotina agendada periódica que consulta todas as cobranças com status pendente
-- Para cada cobrança pendente cuja data de vencimento seja anterior à data atual, o sistema altera o status para atrasado
-- Cobranças com vencimento na data atual ou futura permanecem com status pendente
-- O status de inadimplência atualizado passa a refletir imediatamente na priorização da listagem financeira do administrador e nas verificações de bloqueio por atraso do aluno
-
----
-
