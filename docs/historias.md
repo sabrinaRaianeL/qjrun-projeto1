@@ -249,15 +249,17 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
-### HU018: Listar eventos ativos
+### HU018: Listar eventos ativos e acompanhar inscrições
 
 **Como** usuário autenticado (administrador ou aluno),  
-**quero** visualizar a lista de eventos ativos do clube de corrida,  
-**para** consultar informações de eventos.
+**quero** visualizar a lista de eventos ativos do clube de corrida e acompanhar a situação das inscrições,  
+**para** consultar provas, treinos especiais e gerenciar as participações.
 
 **Critérios de aceitação:**
 - O sistema retorna apenas os eventos que estão com status ativo
-- Cada evento da lista exibe nome, descrição, local, data, horário, quantidade de vagas , valor de inscrição e quantidade de alunos já inscritos
+- Cada evento da lista exibe nome, descrição, local, data, horário, quantidade de vagas, valor de inscrição e quantidade de alunos inscritos
+- O aluno autenticado pode consultar suas próprias inscrições ativas e visualizar o status de cada solicitação (pendente ou aprovada)
+- O administrador pode visualizar a lista paginada de inscrições dos alunos (priorizando as pendentes no topo) e aprovar manualmente inscrições pendentes, descontando a vaga disponível no evento
 - Caso não existam eventos ativos cadastrados, o sistema exibe uma lista vazia com uma mensagem informativa
 
 ---
@@ -269,7 +271,7 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 **para** atualizar nome, descrição, local, data, horário, número de vagas ou valor de inscrição conforme necessário.
 
 **Critérios de aceitação:**
-- Apenas o usuário com perfil de administrador pode cadastrar eventos
+- Apenas o usuário com perfil de administrador pode editar eventos
 - Caso o ID do evento informado não exista, o sistema retorna erro informando que o evento não foi encontrado
 - Após salvar, os dados atualizados são refletidos imediatamente na listagem de eventos ativos
 
@@ -282,10 +284,10 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 **para** garantir minha vaga e estar apto a participar do evento.
 
 **Critérios de aceitação:**
-- Apenas alunos autenticados podem realizar inscrição em eventos
-- O sistema valida a disponibilidade de vagas antes de confirmar, bloqueando a inscrição caso o número de inscritos já tenha atingido o limite de vagas do evento
-- O sistema impede que o mesmo aluno realize inscrição duplicada em um evento no qual já está inscrito
-- Ao confirmar a inscrição, o aluno é adicionado à lista de inscritos do evento e o saldo de vagas disponíveis é atualizado
+- Apenas alunos autenticados podem solicitar inscrição para si mesmos (ou o administrador em nome de um aluno)
+- O sistema bloqueia a inscrição caso o aluno possua pagamentos em atraso
+- O sistema valida a disponibilidade de vagas antes de confirmar, bloqueando a solicitação caso o limite de vagas já tenha sido atingido ou caso o aluno já possua inscrição ativa no mesmo evento
+- A inscrição é registrada com status inicial pendente e caso o evento possua valor maior que zero, o sistema gera automaticamente uma cobrança vinculada com vencimento para 2 dias
 
 ---
 
@@ -296,10 +298,9 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 **para** liberar minha vaga caso eu não possa mais participar.
 
 **Critérios de aceitação:**
-- Apenas alunos autenticados podem cancelar sua própria inscrição em eventos
-- Caso o aluno não esteja inscrito no evento informado, o sistema bloqueia a operação e retorna erro informando que a inscrição não foi encontrada
-- Caso o ID do evento informado não exista, o sistema retorna erro informando que o evento não foi encontrado
-- Ao confirmar o cancelamento, o aluno é removido da lista de inscritos do evento e uma vaga volta a ficar disponível
+- Apenas alunos autenticados podem cancelar sua própria inscrição (ou o administrador em nome do aluno)
+- Caso o aluno não possua inscrição ativa no evento informado, o sistema bloqueia a operação e retorna erro informando que a inscrição não foi encontrada
+- Ao confirmar o cancelamento, o sistema inativa o registro da inscrição e cancela automaticamente eventuais cobranças pendentes associadas a ela
 
 ---
 
