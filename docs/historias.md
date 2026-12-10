@@ -233,3 +233,19 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
+## Gestão de Eventos
+
+### HU017: Cadastrar evento
+
+**Como** administrador do clube de corrida,  
+**quero** cadastrar um novo evento informando nome, descrição, local, data, horário, número de vagas e valor da inscrição,  
+**para** divulgar treinos especiais e competições para os atletas do clube.
+
+**Critérios de aceitação:**
+- Apenas o usuário com perfil de administrador pode cadastrar eventos
+- O formulário exige os campos obrigatórios: nome, local, data, horário, quantidade de vagas e valor de inscrição, permitindo descrição opcional
+- Todo evento cadastrado é iniciado automaticamente com status ativo
+- Após o cadastro, o evento passa a ser exibido na listagem de eventos ativos
+
+---
+
