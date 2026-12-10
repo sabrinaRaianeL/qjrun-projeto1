@@ -1,0 +1,191 @@
+{
+  "repository": "sabrinaRaianeL/qjrun-projeto1",
+  "milestones": [
+    {
+      "title": "R1 - MVP: Acesso e planos",
+      "description": "Release 1 do story map: contas, login/logout e gestão de planos de mensalidade (HU001-HU007).",
+      "state": "open"
+    },
+    {
+      "title": "R2 - Operação: Alunos e turmas",
+      "description": "Release 2 do story map: listagem de alunos, turmas, vínculo e desativação (HU008-HU014, HU021).",
+      "state": "open"
+    },
+    {
+      "title": "R3 - Eventos e pagamentos",
+      "description": "Release 3 do story map: cadastro e consulta de eventos, inscrição e pagamentos (HU015-HU019).",
+      "state": "open"
+    },
+    {
+      "title": "R4 - Comunicação",
+      "description": "Release 4 do story map: notificações automáticas e fechamento da entrega (HU020).",
+      "state": "open"
+    }
+  ],
+  "labels": [
+    { "name": "épico: autenticação", "color": "5319e7", "description": "Histórias de conta, login e logout" },
+    { "name": "épico: planos", "color": "1d76db", "description": "Planos de mensalidade" },
+    { "name": "épico: alunos", "color": "0e8a16", "description": "Gestão e acompanhamento de alunos" },
+    { "name": "épico: turmas", "color": "0052cc", "description": "Turmas de treino por nível" },
+    { "name": "épico: eventos", "color": "bfd4f2", "description": "Corridas e eventos do clube" },
+    { "name": "épico: pagamentos", "color": "fbca04", "description": "Pagamentos e histórico financeiro" },
+    { "name": "épico: comunicação", "color": "d876e3", "description": "Notificações automáticas" },
+    { "name": "tipo: história de usuário", "color": "c5def5", "description": "História de usuário com critérios de aceitação" },
+    { "name": "release: R1", "color": "ededed", "description": "MVP - Acesso e planos" },
+    { "name": "release: R2", "color": "ededed", "description": "Operação - Alunos e turmas" },
+    { "name": "release: R3", "color": "ededed", "description": "Eventos e pagamentos" },
+    { "name": "release: R4", "color": "ededed", "description": "Comunicação" },
+    { "name": "prioridade: alta", "color": "d93f0b", "description": "Bloqueante para a release" },
+    { "name": "prioridade: média", "color": "fbca04", "description": "Importante, mas pode ser reagendada" },
+    { "name": "prioridade: baixa", "color": "0e8a16", "description": "Melhoria não urgente" }
+  ],
+  "issues": [
+    {
+      "title": "HU001 - Cadastro de conta",
+      "labels": ["épico: autenticação", "tipo: história de usuário", "release: R1", "prioridade: alta"],
+      "milestone": "R1 - MVP: Acesso e planos",
+      "estimate": 5,
+      "body": "**Como** participante do clube de corrida, **quero** criar uma conta informando meus dados pessoais, **para** acessar o QJRun conforme o meu perfil no clube.\n\n**Épico:** Autenticação | **Release:** R1 | **Estimativa:** 5 pontos | **Prioridade:** Alta\n\n**Critérios de aceitação:**\n- O formulário solicita nome completo, CPF, e-mail, senha e telefone (opcional)\n- O sistema valida se CPF e e-mail já estão cadastrados\n- A primeira conta do sistema é criada como Administrador\n- Demais contas são criadas como Aluno, exigem data de nascimento e plano ativo, e geram matrícula única\n- A senha tem no mínimo 8 caracteres e é armazenada criptografada\n- A conta inicia ativa e o usuário é redirecionado para o login\n\n**Dependências:** HU004 (planos)"
+    },
+    {
+      "title": "HU002 - Login",
+      "labels": ["épico: autenticação", "tipo: história de usuário", "release: R1", "prioridade: alta"],
+      "milestone": "R1 - MVP: Acesso e planos",
+      "estimate": 3,
+      "body": "**Como** usuário cadastrado, **quero** fazer login com e-mail e senha, **para** acessar as funcionalidades conforme meu perfil.\n\n**Épico:** Autenticação | **Release:** R1 | **Estimativa:** 3 pontos | **Prioridade:** Alta\n\n**Critérios de aceitação:**\n- Valida se o e-mail existe e a senha corresponde ao hash armazenado\n- Contas desativadas não conseguem entrar\n- Erro informa se o problema é e-mail ou senha\n- A API retorna token JWT com dados de autenticação e perfil\n- Após o login, o usuário vai para a home do seu perfil\n\n**Dependências:** HU001"
+    },
+    {
+      "title": "HU003 - Logout",
+      "labels": ["épico: autenticação", "tipo: história de usuário", "release: R1", "prioridade: alta"],
+      "milestone": "R1 - MVP: Acesso e planos",
+      "estimate": 1,
+      "body": "**Como** usuário autenticado, **quero** encerrar minha sessão, **para** sair da conta com segurança.\n\n**Épico:** Autenticação | **Release:** R1 | **Estimativa:** 1 ponto | **Prioridade:** Alta\n\n**Critérios de aceitação:**\n- Botão Sair acessível em qualquer página autenticada\n- Token JWT e dados da sessão são removidos do armazenamento local\n- Usuário é redirecionado para o login\n- Rotas protegidas voltam a exigir autenticação"
+    },
+    {
+      "title": "HU004 - Cadastrar plano de mensalidade",
+      "labels": ["épico: planos", "tipo: história de usuário", "release: R1", "prioridade: alta"],
+      "milestone": "R1 - MVP: Acesso e planos",
+      "estimate": 3,
+      "body": "**Como** administrador, **quero** cadastrar planos de mensalidade, **para** disponibilizar assinaturas aos alunos.\n\n**Épico:** Planos | **Release:** R1 | **Estimativa:** 3 pontos | **Prioridade:** Alta\n\n**Critérios de aceitação:**\n- Somente administrador pode cadastrar\n- Formulário exige nome, descrição, valor mensal e duração em meses\n- Valor deve ser maior que zero\n- Plano inicia ativo e aparece na listagem de planos ativos"
+    },
+    {
+      "title": "HU005 - Listar planos de mensalidade",
+      "labels": ["épico: planos", "tipo: história de usuário", "release: R1", "prioridade: média"],
+      "milestone": "R1 - MVP: Acesso e planos",
+      "estimate": 2,
+      "body": "**Como** usuário autenticado, **quero** visualizar os planos ativos, **para** consultar valores, tipos e condições.\n\n**Épico:** Planos | **Release:** R1 | **Estimativa:** 2 pontos | **Prioridade:** Média\n\n**Critérios de aceitação:**\n- Exibe apenas planos com status ativo\n- Consulta disponível para qualquer usuário autenticado\n- Cada item mostra nome, descrição, valor e duração\n- Sem planos ativos, exibe mensagem informativa"
+    },
+    {
+      "title": "HU006 - Editar plano de mensalidade",
+      "labels": ["épico: planos", "tipo: história de usuário", "release: R1", "prioridade: média"],
+      "milestone": "R1 - MVP: Acesso e planos",
+      "estimate": 3,
+      "body": "**Como** administrador, **quero** editar um plano existente, **para** atualizar seus dados sem comprometer o histórico.\n\n**Épico:** Planos | **Release:** R1 | **Estimativa:** 3 pontos | **Prioridade:** Média\n\n**Critérios de aceitação:**\n- Somente administrador pode editar\n- A edição desativa a versão anterior e cria um novo registro ativo com os dados atualizados (ADR 0005)\n- ID inexistente retorna erro de plano não encontrado\n- Apenas a nova versão aparece na listagem de planos ativos"
+    },
+    {
+      "title": "HU007 - Desativar plano de mensalidade",
+      "labels": ["épico: planos", "tipo: história de usuário", "release: R1", "prioridade: média"],
+      "milestone": "R1 - MVP: Acesso e planos",
+      "estimate": 2,
+      "body": "**Como** administrador, **quero** desativar um plano que não será mais ofertado, **para** removê-lo das opções sem apagar seu histórico.\n\n**Épico:** Planos | **Release:** R1 | **Estimativa:** 2 pontos | **Prioridade:** Média\n\n**Critérios de aceitação:**\n- Somente administrador pode desativar\n- Exclusão lógica: status muda para inativo sem apagar o registro (ADR 0004)\n- ID inexistente retorna erro\n- Plano desativado deixa de aparecer na listagem de ativos"
+    },
+    {
+      "title": "HU008 - Listar alunos vinculados a um plano",
+      "labels": ["épico: planos", "tipo: história de usuário", "release: R2", "prioridade: média"],
+      "milestone": "R2 - Operação: Alunos e turmas",
+      "estimate": 2,
+      "body": "**Como** administrador, **quero** consultar os alunos de um plano específico, **para** identificar os assinantes vinculados.\n\n**Épico:** Planos | **Release:** R2 | **Estimativa:** 2 pontos | **Prioridade:** Média\n\n**Critérios de aceitação:**\n- Somente administrador pode consultar\n- ID de plano inexistente retorna erro\n- Lista mostra nome, matrícula, CPF, e-mail, telefone, nascimento, status e turma atual ou Sem Turma\n- Sem alunos associados, retorna lista vazia com mensagem informativa"
+    },
+    {
+      "title": "HU009 - Listar alunos cadastrados",
+      "labels": ["épico: alunos", "tipo: história de usuário", "release: R2", "prioridade: alta"],
+      "milestone": "R2 - Operação: Alunos e turmas",
+      "estimate": 2,
+      "body": "**Como** administrador, **quero** visualizar a lista de alunos cadastrados, **para** acompanhar atletas, planos e turmas.\n\n**Épico:** Alunos | **Release:** R2 | **Estimativa:** 2 pontos | **Prioridade:** Alta\n\n**Critérios de aceitação:**\n- Somente administrador acessa a listagem geral\n- Cada registro mostra nome, matrícula, CPF, e-mail, telefone, status, plano contratado e turma ou Sem Turma\n- Sem alunos cadastrados, exibe mensagem informativa"
+    },
+    {
+      "title": "HU010 - Cadastrar turma",
+      "labels": ["épico: turmas", "tipo: história de usuário", "release: R2", "prioridade: alta"],
+      "milestone": "R2 - Operação: Alunos e turmas",
+      "estimate": 3,
+      "body": "**Como** administrador, **quero** cadastrar uma turma com nome, nível e horários, **para** organizar os grupos de treino.\n\n**Épico:** Turmas | **Release:** R2 | **Estimativa:** 3 pontos | **Prioridade:** Alta\n\n**Critérios de aceitação:**\n- Formulário exige nome, nível (iniciante, médio ou avançado), início e término\n- Turma inicia ativa com zero alunos vinculados\n- Após cadastro, aparece na listagem de turmas ativas"
+    },
+    {
+      "title": "HU011 - Listar turmas",
+      "labels": ["épico: turmas", "tipo: história de usuário", "release: R2", "prioridade: média"],
+      "milestone": "R2 - Operação: Alunos e turmas",
+      "estimate": 2,
+      "body": "**Como** usuário autenticado, **quero** visualizar as turmas ativas, **para** consultar nomes, níveis, horários e quantidade de alunos.\n\n**Épico:** Turmas | **Release:** R2 | **Estimativa:** 2 pontos | **Prioridade:** Média\n\n**Critérios de aceitação:**\n- Retorna apenas turmas ativas\n- Cada item mostra nome, nível, início, término e quantidade de alunos ativos\n- Sem turmas ativas, exibe lista vazia com mensagem informativa"
+    },
+    {
+      "title": "HU012 - Editar turma",
+      "labels": ["épico: turmas", "tipo: história de usuário", "release: R2", "prioridade: média"],
+      "milestone": "R2 - Operação: Alunos e turmas",
+      "estimate": 2,
+      "body": "**Como** administrador, **quero** editar uma turma existente, **para** atualizar nome, nível ou horários.\n\n**Épico:** Turmas | **Release:** R2 | **Estimativa:** 2 pontos | **Prioridade:** Média\n\n**Critérios de aceitação:**\n- Administrador altera nome, nível, início e término preservando id e status (ADR 0005)\n- ID inexistente retorna erro de turma não encontrada\n- Dados e contagem de alunos refletidos imediatamente na listagem"
+    },
+    {
+      "title": "HU013 - Desativar turma",
+      "labels": ["épico: turmas", "tipo: história de usuário", "release: R2", "prioridade: média"],
+      "milestone": "R2 - Operação: Alunos e turmas",
+      "estimate": 2,
+      "body": "**Como** administrador, **quero** desativar uma turma fora de funcionamento, **para** removê-la da listagem sem apagar o registro.\n\n**Épico:** Turmas | **Release:** R2 | **Estimativa:** 2 pontos | **Prioridade:** Média\n\n**Critérios de aceitação:**\n- Bloqueia a desativação se houver alunos ativos vinculados, orientando realocação (HU014)\n- Sem alunos vinculados, realiza exclusão lógica (ADR 0004)\n- ID inexistente retorna erro\n- Turma desativada deixa de ser exibida"
+    },
+    {
+      "title": "HU014 - Vincular aluno a turma",
+      "labels": ["épico: alunos", "tipo: história de usuário", "release: R2", "prioridade: alta"],
+      "milestone": "R2 - Operação: Alunos e turmas",
+      "estimate": 3,
+      "body": "**Como** administrador, **quero** vincular um aluno a uma turma, **para** organizar treinos por nível de experiência.\n\n**Épico:** Alunos | **Release:** R2 | **Estimativa:** 3 pontos | **Prioridade:** Alta\n\n**Critérios de aceitação:**\n- Somente administrador pode vincular\n- Valida se aluno e turma existem e estão ativos\n- Cada aluno tem no máximo um vínculo ativo; trocar de turma desativa o vínculo anterior\n- Contagem de alunos da turma é recalculada imediatamente\n- Tentativa de vincular a turma inativa retorna erro com o motivo\n\n**Dependências:** HU009, HU010"
+    },
+    {
+      "title": "HU015 - Cadastrar evento ou corrida",
+      "labels": ["épico: eventos", "tipo: história de usuário", "release: R3", "prioridade: alta"],
+      "milestone": "R3 - Eventos e pagamentos",
+      "estimate": 3,
+      "body": "**Como** administrador, **quero** cadastrar eventos e corridas com data, local, valor e vagas, **para** abrir inscrições de forma organizada.\n\n**Épico:** Eventos | **Release:** R3 | **Estimativa:** 3 pontos | **Prioridade:** Alta\n\n**Critérios de aceitação:**\n- Somente administrador pode cadastrar\n- Formulário exige nome, descrição, data e hora, local, valor e quantidade de vagas\n- Data deve ser futura, valor maior ou igual a zero e vagas maior que zero\n- Evento inicia ativo com zero inscrições e aparece na listagem"
+    },
+    {
+      "title": "HU016 - Listar eventos e corridas",
+      "labels": ["épico: eventos", "tipo: história de usuário", "release: R3", "prioridade: média"],
+      "milestone": "R3 - Eventos e pagamentos",
+      "estimate": 2,
+      "body": "**Como** usuário autenticado, **quero** visualizar os próximos eventos e corridas, **para** consultar datas, locais, valores e vagas.\n\n**Épico:** Eventos | **Release:** R3 | **Estimativa:** 2 pontos | **Prioridade:** Média\n\n**Critérios de aceitação:**\n- Exibe eventos ativos ordenados por data\n- Cada item mostra nome, descrição, data, local, valor e vagas restantes\n- Administradores veem também eventos inativos\n- Sem eventos ativos, exibe mensagem informativa"
+    },
+    {
+      "title": "HU017 - Inscrever-se em evento ou corrida",
+      "labels": ["épico: eventos", "tipo: história de usuário", "release: R3", "prioridade: alta"],
+      "milestone": "R3 - Eventos e pagamentos",
+      "estimate": 5,
+      "body": "**Como** aluno, **quero** me inscrever em um evento, **para** garantir minha vaga sem depender de mensagens privadas.\n\n**Épico:** Eventos | **Release:** R3 | **Estimativa:** 5 pontos | **Prioridade:** Alta\n\n**Critérios de aceitação:**\n- Somente alunos podem se inscrever\n- Bloqueia evento inativo, sem vagas e aluno com plano inativo, informando o motivo\n- Impede inscrição duplicada do mesmo aluno no mesmo evento\n- Inscrição criada com status pendente até o pagamento (HU018)\n- Confirmação final mostra dados do evento e situação do pagamento\n\n**Dependências:** HU016, HU001, HU018"
+    },
+    {
+      "title": "HU018 - Registrar pagamento",
+      "labels": ["épico: pagamentos", "tipo: história de usuário", "release: R3", "prioridade: alta"],
+      "milestone": "R3 - Eventos e pagamentos",
+      "estimate": 3,
+      "body": "**Como** administrador, **quero** registrar pagamento de mensalidade ou inscrição, **para** atualizar o status financeiro.\n\n**Épico:** Pagamentos | **Release:** R3 | **Estimativa:** 3 pontos | **Prioridade:** Alta\n\n**Critérios de aceitação:**\n- Somente administrador pode registrar\n- Formulário exige aluno, tipo, valor, data e forma de pagamento\n- Valor deve ser maior que zero\n- Cria registro com status pago e nunca altera registros existentes\n- Pagamento de inscrição muda o status da inscrição para confirmada\n- Gera notificação de confirmação para o aluno (HU020)"
+    },
+    {
+      "title": "HU019 - Consultar histórico de pagamentos",
+      "labels": ["épico: pagamentos", "tipo: história de usuário", "release: R3", "prioridade: média"],
+      "milestone": "R3 - Eventos e pagamentos",
+      "estimate": 2,
+      "body": "**Como** aluno, **quero** consultar meu histórico de pagamentos, **para** saber se mensalidade e inscrições estão em dia.\n\n**Épico:** Pagamentos | **Release:** R3 | **Estimativa:** 2 pontos | **Prioridade:** Média\n\n**Critérios de aceitação:**\n- Aluno vê apenas seus pagamentos; administrador vê todos\n- Cada registro mostra data, tipo, descrição, valor e status\n- Ordenação do mais recente para o mais antigo\n- Sem pagamentos, exibe mensagem informativa"
+    },
+    {
+      "title": "HU020 - Visualizar notificações",
+      "labels": ["épico: comunicação", "tipo: história de usuário", "release: R4", "prioridade: média"],
+      "milestone": "R4 - Comunicação",
+      "estimate": 3,
+      "body": "**Como** usuário autenticado, **quero** visualizar notificações automáticas, **para** não perder informações no WhatsApp.\n\n**Épico:** Comunicação | **Release:** R4 | **Estimativa:** 3 pontos | **Prioridade:** Média\n\n**Critérios de aceitação:**\n- Notificações geradas automaticamente: vínculo à turma, vencimento de plano, abertura de evento e confirmação de pagamento\n- Lista mostra mensagem, data e indicador de não lida, ordenada da mais recente\n- Usuário pode marcar uma notificação como lida\n- Contador de não lidas é atualizado após leitura\n- Sem notificações, exibe mensagem informativa"
+    },
+    {
+      "title": "HU021 - Desativar aluno",
+      "labels": ["épico: alunos", "tipo: história de usuário", "release: R2", "prioridade: baixa"],
+      "milestone": "R2 - Operação: Alunos e turmas",
+      "estimate": 2,
+      "body": "**Como** administrador, **quero** desativar o cadastro de um aluno que saiu do clube, **para** removê-lo das listagens sem apagar seu histórico.\n\n**Épico:** Alunos | **Release:** R2 | **Estimativa:** 2 pontos | **Prioridade:** Baixa\n\n**Critérios de aceitação:**\n- Somente administrador pode desativar\n- Exclusão lógica: status muda para inativo preservando pagamentos e inscrições (ADR 0004)\n- Aluno inativo não consegue login (HU002)\n- Deixa de aparecer nas listagens ativas e na contagem da turma\n- ID inexistente retorna erro"
+    }
+  ]
+}
