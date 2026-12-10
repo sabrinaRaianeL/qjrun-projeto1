@@ -124,9 +124,24 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
+### HU009: Escolher ou alterar plano de mensalidade
+
+**Como** aluno autenticado,  
+**quero** escolher ou alterar o meu plano de mensalidade entre os planos ativos do clube,  
+**para** contratar uma assinatura ou adequar meu plano atual às minhas necessidades de treino.
+
+**Critérios de aceitação:**
+- Apenas alunos autenticados podem escolher ou alterar o seu próprio plano de mensalidade
+- O sistema permite selecionar apenas planos que estejam com status ativo
+- O sistema impede a alteração caso o aluno selecione o mesmo plano ao qual já está vinculado atualmente
+- Ao confirmar a operação, o vínculo do aluno é atualizado para o novo plano selecionado e as próximas cobranças de mensalidade passam a considerar o valor e a duração do novo plano
+- Caso o plano informado não exista ou esteja inativo, o sistema bloqueia a operação e retorna erro
+
+---
+
 ## Gestão de Alunos
 
-### HU009: Listar alunos cadastrados
+### HU010: Listar alunos cadastrados
 
 **Como** administrador do clube de corrida,  
 **quero** visualizar a lista de alunos cadastrados no sistema,  
@@ -141,7 +156,7 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ## Gestão de Turmas
 
-### HU010: Cadastrar turma
+### HU011: Cadastrar turma
 
 **Como** administrador do clube de corrida,  
 **quero** cadastrar uma nova turma informando nome, nível (iniciante, médio ou avançado), horário de início e horário de término,  
@@ -154,7 +169,7 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
-### HU011: Listar turmas
+### HU012: Listar turmas
 
 **Como** usuário autenticado (administrador ou aluno),  
 **quero** visualizar a lista de turmas ativas do clube de corrida,  
@@ -167,7 +182,7 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
-### HU012: Editar turma
+### HU013: Editar turma
 
 **Como** administrador do clube de corrida,  
 **quero** editar os dados de uma turma existente,  
@@ -180,7 +195,7 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
-### HU013: Desativar turma
+### HU014: Desativar turma
 
 **Como** administrador do clube de corrida,  
 **quero** desativar uma turma que não está mais em funcionamento,  
@@ -194,7 +209,7 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
-### HU014: Visualizar alunos vinculados a uma turma
+### HU015: Visualizar alunos vinculados a uma turma
 
 **Como** administrador do clube de corrida,  
 **quero** visualizar a lista de alunos vinculados a uma turma específica,  
@@ -207,7 +222,7 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
-### HU015: Vincular aluno a uma turma
+### HU016: Vincular aluno a uma turma
 
 **Como** administrador do clube de corrida,  
 **quero** vincular um aluno cadastrado a uma turma existente,  
@@ -220,7 +235,7 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
-### HU016: Remover aluno de uma turma
+### HU017: Remover aluno de uma turma
 
 **Como** administrador do clube de corrida,  
 **quero** desvincular um aluno de uma turma específica,  
@@ -235,7 +250,7 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ## Gestão de Eventos
 
-### HU017: Cadastrar evento
+### HU018: Cadastrar evento
 
 **Como** administrador do clube de corrida,  
 **quero** cadastrar um novo evento informando nome, descrição, local, data, horário, número de vagas e valor da inscrição,  
@@ -249,7 +264,7 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
-### HU018: Listar eventos ativos e acompanhar inscrições
+### HU019: Listar eventos ativos e acompanhar inscrições
 
 **Como** usuário autenticado (administrador ou aluno),  
 **quero** visualizar a lista de eventos ativos do clube de corrida e acompanhar a situação das inscrições,  
@@ -264,7 +279,7 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
-### HU019: Editar evento
+### HU020: Editar evento
 
 **Como** administrador do clube de corrida,  
 **quero** editar os dados de um evento existente,  
@@ -277,7 +292,7 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
-### HU020: Inscrever-se em um evento
+### HU021: Inscrever-se em um evento
 
 **Como** aluno autenticado,  
 **quero** me inscrever em um evento ativo disponível no clube de corrida,  
@@ -291,7 +306,7 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
-### HU021: Cancelar inscrição em um evento
+### HU022: Cancelar inscrição em um evento
 
 **Como** aluno autenticado,  
 **quero** cancelar minha inscrição em um evento no qual estou inscrito,  
@@ -304,7 +319,7 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
-### HU022: Desativar evento
+### HU023: Desativar evento
 
 **Como** administrador do clube de corrida,  
 **quero** desativar um evento cancelado ou já encerrado,  
@@ -320,7 +335,7 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ## Gestão de Pagamentos
 
-### HU023: Listar pagamentos
+### HU024: Listar pagamentos
 
 **Como** administrador do clube de corrida,  
 **quero** visualizar a lista dos pagamentos registrados no sistema com os atrasos atualizados automaticamente,  
@@ -335,7 +350,7 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
-### HU024: Consultar faturas e código Pix
+### HU025: Consultar faturas e código Pix
 
 **Como** aluno autenticado,  
 **quero** visualizar o histórico das minhas faturas e acessar o código Pix Copia e Cola das cobranças geradas para mim,  
@@ -349,7 +364,7 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
-### HU025: Confirmar pagamento
+### HU026: Confirmar pagamento
 
 **Como** administrador do clube de corrida,  
 **quero** registrar manualmente a baixa de um pagamento recebido ou acompanhar a confirmação automática vinda do gateway,  
