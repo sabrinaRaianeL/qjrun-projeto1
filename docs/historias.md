@@ -344,3 +344,20 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 - A consulta retorna os resultados de forma paginada, ordenando prioritariamente os pagamentos com status atrasado e pendente
 - Cada pagamento exibe o aluno vinculado, tipo de pagamento (plano ou inscrição), referência, valor, data de vencimento, data de pagamento (quando houver) e status atual
 - Caso não existam pagamentos registrados, o sistema retorna uma página vazia com uma mensagem informativa
+
+---
+
+### HU025: Consultar faturas e código pix
+
+**Como** aluno autenticado,  
+**quero** visualizar o histórico das minhas faturas e acessar o código Pix Copia e Cola das cobranças em aberto,  
+**para** acompanhar minhas mensalidades e taxas de inscrição em eventos e realizar os pagamentos pendentes.
+
+**Critérios de aceitação:**
+- O aluno autenticado pode consultar exclusivamente as suas próprias faturas
+- O sistema bloqueia o acesso caso um aluno tente consultar faturas vinculadas a outro ID de usuário
+- Cada fatura exibe referência, tipo de pagamento, valor, data de vencimento, data de pagamento (quando paga), status e o código pix
+- Caso o aluno ainda não possua faturas registradas, o sistema retorna uma lista vazia com uma mensagem informativa
+
+---
+
