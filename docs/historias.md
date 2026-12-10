@@ -303,3 +303,17 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
+### HU022: Desativar evento
+
+**Como** administrador do clube de corrida,  
+**quero** desativar um evento cancelado ou já encerrado,  
+**para** removê-lo da listagem de eventos ativos sem apagar seu histórico e os registros de inscrição do banco de dados.
+
+**Critérios de aceitação:**
+- Apenas administradores autenticados podem desativar eventos
+- Ao confirmar a desativação, o sistema realiza uma exclusão lógica, alterando o status do evento para inativo sem excluí-lo fisicamente do banco
+- Caso o ID do evento informado não exista, o sistema retorna erro informando que o evento não foi encontrado
+- Eventos desativados deixam de ser exibidos na listagem de eventos ativos e não aceitam novas inscrições
+
+---
+
