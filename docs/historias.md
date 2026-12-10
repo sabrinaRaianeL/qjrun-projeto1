@@ -374,3 +374,17 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
+### HU027: Atualizar automaticamente pagamentos vencidos para atrasados
+
+**Como** sistema do clube de corrida,  
+**quero** verificar periodicamente as cobranças com status pendente cuja data de vencimento já passou e alterá-las para atrasadas,  
+**para** manter o controle de inadimplência sempre atualizado sem depender de verificação manual.
+
+**Critérios de aceitação:**
+- O sistema executa automaticamente uma rotina agendada periódica que consulta todas as cobranças com status pendente
+- Para cada cobrança pendente cuja data de vencimento seja anterior à data atual, o sistema altera o status para atrasado
+- Cobranças com vencimento na data atual ou futura permanecem com status pendente
+- O status de inadimplência atualizado passa a refletir imediatamente na priorização da listagem financeira do administrador e nas verificações de bloqueio por atraso do aluno
+
+---
+
