@@ -3,7 +3,7 @@
 ## Acesso ao mapa
 
 O story map completo está no Miro:  
-**[Acessar no Miro →](https://miro.com/app/board/qjrun-story-map)**
+**[Acessar no Miro →](https://miro.com/app/board/uXjVEEYfhQM=/?share_link_id=347322043123)**
 
 ---
 
