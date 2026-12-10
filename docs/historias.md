@@ -207,3 +207,15 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
+### HU015: Vincular aluno a uma turma
+
+**Como** administrador do clube de corrida,  
+**quero** vincular um aluno cadastrado a uma turma existente,  
+**para** alocar o atleta no grupo de treino adequado ao seu nível e horário.
+
+**Critérios de aceitação:**
+- Ao confirmar a vinculação, o sistema associa o aluno à turma selecionada e atualiza a contagem de alunos ativos da turma
+- Caso o aluno já esteja vinculado a outra turma, sua associação é substituída pela nova turma selecionada
+- Caso o ID da turma ou do aluno informado não exista, o sistema retorna erro informando que o registro não foi encontrado
+
+---
