@@ -275,3 +275,14 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
+### HU020: Inscrever-se em um evento
+
+**Como** aluno autenticado,  
+**quero** me inscrever em um evento ativo disponível no clube de corrida,  
+**para** garantir minha vaga e estar apto a participar do evento.
+
+**Critérios de aceitação:**
+- Apenas alunos autenticados podem realizar inscrição em eventos
+- O sistema valida a disponibilidade de vagas antes de confirmar, bloqueando a inscrição caso o número de inscritos já tenha atingido o limite de vagas do evento
+- O sistema impede que o mesmo aluno realize inscrição duplicada em um evento no qual já está inscrito
+- Ao confirmar a inscrição, o aluno é adicionado à lista de inscritos do evento e o saldo de vagas disponíveis é atualizado
