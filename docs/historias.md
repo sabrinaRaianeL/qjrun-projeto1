@@ -333,3 +333,14 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
+### HU024: Listar pagamentos
+
+**Como** administrador do clube de corrida,  
+**quero** visualizar a lista dos pagamentos registrados no sistema,  
+**para** acompanhar a situação financeira, priorizando cobranças em atraso e pendentes.
+
+**Critérios de aceitação:**
+- Apenas administradores autenticados podem acessar a lista de pagamentos do clube
+- A consulta retorna os resultados de forma paginada, ordenando prioritariamente os pagamentos com status atrasado e pendente
+- Cada pagamento exibe o aluno vinculado, tipo de pagamento (plano ou inscrição), referência, valor, data de vencimento, data de pagamento (quando houver) e status atual
+- Caso não existam pagamentos registrados, o sistema retorna uma página vazia com uma mensagem informativa
