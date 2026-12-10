@@ -361,3 +361,16 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 
 ---
 
+### HU026: Confirmar pagamento e aprovar inscrição vinculada
+
+**Como** sistema do clube de corrida (via retorno do gateway de pagamento ou baixa administrativa),  
+**quero** registrar a confirmação de uma cobrança paga e aprovar automaticamente a inscrição em evento quando aplicável,  
+**para** manter o status financeiro atualizado e liberar a participação do aluno sem intervenção manual extra.
+
+**Critérios de aceitação:**
+- Ao receber a confirmação de pagamento (via webhook do gateway de pagamento ou ação de baixa por administrador autenticado ), o sistema atualiza o status da cobrança para pago e registra a data de pagamento com a data atual
+- Quando o pagamento confirmado for do tipo taxa de evento e possuir uma inscrição vinculada, o sistema aprova automaticamente a inscrição correspondente
+- Caso o ID do pagamento informado não exista, o sistema retorna erro informando que o pagamento não foi encontrado
+
+---
+
