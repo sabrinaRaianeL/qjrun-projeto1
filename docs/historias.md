@@ -219,3 +219,17 @@ As histórias estão organizadas por épico. Cada história tem critérios de ac
 - Caso o ID da turma ou do aluno informado não exista, o sistema retorna erro informando que o registro não foi encontrado
 
 ---
+
+### HU016: Remover aluno de uma turma
+
+**Como** administrador do clube de corrida,  
+**quero** desvincular um aluno de uma turma específica,  
+**para** manter a organização dos grupos de treino atualizada quando um atleta deixar a turma ou precisar ser realocado.
+
+**Critérios de aceitação:**
+- Ao confirmar a remoção, o sistema desvincula o aluno da turma sem excluir seu cadastro na plataforma e atualiza a contagem de alunos ativos da turma
+- Caso o aluno informado não pertença à turma especificada ou não esteja vinculado a nenhuma turma, o sistema bloqueia a operação e retorna erro
+- Caso o ID do aluno informado não exista, o sistema retorna erro informando que o aluno não foi encontrado
+
+---
+
