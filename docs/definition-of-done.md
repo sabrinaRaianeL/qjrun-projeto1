@@ -55,4 +55,4 @@ A Definition of Done (DoD) estabelece o mínimo que uma história de usuário pr
 
 A DoD vale para qualquer sprint e qualquer épico. Uma história que mexe somente na API não fica "done" apenas porque o endpoint responde: o comportamento precisa estar verificável por quem usa o QJRun. Se algum critério não pôde ser checado por dependência externa, isso é registrado no card antes de movê-lo para "Done".
 
-> Estrutura de referência: repositório IFgram. O conteúdo acima foi escrito a partir das histórias, personas, entrevistas e ADRs do QJRun — não é uma cópia do projeto base.
+

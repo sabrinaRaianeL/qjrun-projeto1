@@ -43,4 +43,3 @@ A Definition of Ready (DoR) define o que uma história precisa ter antes de ser 
 
 DoR e DoD se complementam: a DoR diz quando a história pode entrar na sprint; a DoD diz quando pode ser entregue. Uma HU sem ator claro, sem critério verificável ou com dependência desconhecida deve voltar para o refinamento em vez de ocupar o planejamento.
 
-> Estrutura de referência: repositório IFgram. O conteúdo acima foi escrito a partir das histórias, personas, entrevistas e ADRs do QJRun — não é uma cópia do projeto base.
