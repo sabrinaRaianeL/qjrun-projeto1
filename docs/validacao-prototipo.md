@@ -3,7 +3,7 @@
 ## Informações gerais
 
 - **Ferramenta:** Figma (protótipo navegável)
-- **Acesso ao protótipo:** [Ver no Figma →]()
+- **Acesso ao protótipo:** [Ver no Figma →](https://www.figma.com/make/Dw0gXYuQkslcNpgKstcoBx/Prot%C3%B3tipo-QJRun?t=PGr4I9IY7u840Kzu-1)
 - **Sessões realizadas:** 2 sessões individuais, com 1 participante cada (2 participantes no total)
 - **Perfil dos participantes:** gestor do clube de corrida (que também atua como personal trainer) e um dos alunos participantes do clube
 - **Metodologia:** teste de usabilidade com tarefas definidas + entrevista pós-teste
