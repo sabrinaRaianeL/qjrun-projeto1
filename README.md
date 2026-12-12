@@ -2,6 +2,15 @@
 
 Este repositório reúne a documentação de planejamento, descoberta, arquitetura e backlog do sistema **QJRun**, desenvolvida para a disciplina **Projeto I** do curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas (ADS) do IFPB Campus Monteiro.
 
+--- 
+
+## Equipe
+
+| Integrante | Matrícula |
+|------------|-----------|
+| Danilo Caboclo Tenorio da Silva | 202015020027 |
+| Sabrina Raiane Lima Barbosa | 202315020017 |
+
 ---
 
 ## Sobre o QJRun
